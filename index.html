@@ -359,7 +359,6 @@ footer {
         <li><a href="#about">ABOUT</a></li>
         <li><a href="#stack">STACK</a></li>
         <li><a href="#experience">EXPERIENCE</a></li>
-        <li><a href="#projects">PROJECTS</a></li>
         <li><a href="#contacts">CONTACT</a></li>
     </ul>
 </nav>
@@ -384,7 +383,7 @@ footer {
 
     <h1>
         Hello, I'm<br>
-        <span>YOUR NAME</span>
+        <span>GANEEV ARTUR</span>
     </h1>
 
     <p class="hero-description">
@@ -432,16 +431,20 @@ footer {
     </h2>
 
     <p class="muted" style="max-width:800px">
-        Здесь расскажи о себе как о DevOps Engineer.
-        Опиши свой профессиональный путь, опыт работы
-        с инфраструктурой, автоматизацией, CI/CD,
-        облачными платформами и Linux-системами.
-
+        Последние два года работаю в компании-интеграторе.
+        Главное — развертывания контура, подготовка инфраструктуры
+        под проект сократилась с 4 часов до 30 минут.
         <br><br>
-
-        Расскажи, какие задачи умеешь решать,
-        какие процессы автоматизировал и какие
-        технические проблемы приходилось устранять.
+        Отвечаю за то, чтобы контуры поднимались не руками,
+        а по кнопке.<br>
+        Снятие бекапов: Пока реплика жива — бекапы есть. 
+        Реплика умерла — бекапирование умерло вместе с ней, и никто не заметил,
+        потому что задача молчала. 
+        Стало — крон-задача вне кластера, сама находит текущую реплику и бекапит на ней. Реплику можно терять — бекап не привязан к ноде.
+        <br><br>
+        Нода продуктового кластера патрони умерла и перестала запускать PG,
+        проверил логи, неправильная настройка patroni съела все место на диске
+        из-за чего бд не смогла запуститься, исправил конфиг так что кластер не заметил, включил ноду.
     </p>
 
 </div>
@@ -461,9 +464,8 @@ footer {
         <div class="skills">
             <span class="skill">Linux</span>
             <span class="skill">Ubuntu</span>
-            <span class="skill">Debian</span>
-            <span class="skill">CentOS</span>
-            <span class="skill">Bash</span>
+            <span class="skill">RedHat</span>
+            <span class="skill">Windows</span>
         </div>
     </div>
 
@@ -471,10 +473,10 @@ footer {
         <h3>// CI/CD & Automation</h3>
         <div class="skills">
             <span class="skill">GitLab CI/CD</span>
-            <span class="skill">Jenkins</span>
-            <span class="skill">GitHub Actions</span>
-            <span class="skill">Ansible</span>
             <span class="skill">Python</span>
+            <span class="skill">PowerShell</span>
+            <span class="skill">Bash</span>
+            <span class="skill">Jenkins</span>
         </div>
     </div>
 
@@ -493,17 +495,15 @@ footer {
         <div class="skills">
             <span class="skill">Terraform</span>
             <span class="skill">Ansible</span>
-            <span class="skill">Vagrant</span>
         </div>
     </div>
 
     <div class="skill-group">
         <h3>// Cloud & Networking</h3>
         <div class="skills">
-            <span class="skill">AWS</span>
-            <span class="skill">Azure</span>
-            <span class="skill">GCP</span>
-            <span class="skill">DNS</span>
+            <span class="skill">Yandex Cloud</span>
+            <span class="skill">VKCloud</span>
+            <span class="skill">HaProxy</span>
             <span class="skill">Nginx</span>
             <span class="skill">TCP/IP</span>
         </div>
@@ -514,14 +514,10 @@ footer {
         <div class="skills">
             <span class="skill">Prometheus</span>
             <span class="skill">Grafana</span>
-            <span class="skill">ELK Stack</span>
             <span class="skill">Loki</span>
+            <span class="skill">VictoriaMetrics</span>
         </div>
     </div>
-
-    <p class="muted" style="font-size:12px">
-        * Удали технологии, с которыми пока не работал.
-    </p>
 
 </div>
 </section>
@@ -536,109 +532,28 @@ footer {
     </h2>
 
     <div class="experience-item">
-        <div class="date">2024 — PRESENT</div>
+        <div class="date">2026 — PRESENT</div>
         <h3>DevOps Engineer</h3>
-        <p class="muted">Company Name</p>
+        <p class="muted">ICL Soft</p>
+        <p class="muted">BPM department</p>
         <p class="muted">
             • Разработка и поддержка CI/CD pipelines.<br>
             • Автоматизация инфраструктуры.<br>
-            • Работа с Docker и Kubernetes.<br>
             • Мониторинг и оптимизация систем.
         </p>
     </div>
 
     <div class="experience-item">
-        <div class="date">2022 — 2024</div>
-        <h3>Junior System Administrator</h3>
-        <p class="muted">Company Name</p>
+        <div class="date">2025 — 2026</div>
+        <h3>Junior DevOps Enginer</h3>
+        <p class="muted">ICL Soft</p>
+        <p class="muted">EntApp department</p>
         <p class="muted">
-            • Администрирование Linux-серверов.<br>
+            • Администрирование Linux-серверов и Windows-серверов.<br>
             • Настройка сетевой инфраструктуры.<br>
             • Управление пользователями и доступами.<br>
             • Автоматизация рутинных задач.
         </p>
-    </div>
-
-</div>
-</section>
-
-<!-- PROJECTS -->
-
-<section id="projects">
-<div class="container">
-
-    <h2 class="section-title">
-        04. <span>Projects</span>
-    </h2>
-
-    <div class="grid">
-
-        <div class="card">
-            <h3>01 / CI/CD Pipeline</h3>
-            <p>
-                Автоматизация сборки, тестирования
-                и деплоя приложения с помощью GitLab CI/CD.
-            </p>
-            <a href="#" class="project-link">
-                GitLab Repository →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>02 / Docker Infrastructure</h3>
-            <p>
-                Контейнеризация приложения,
-                настройка Docker Compose и Nginx.
-            </p>
-            <a href="#" class="project-link">
-                GitLab Repository →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>03 / Kubernetes</h3>
-            <p>
-                Развёртывание приложения
-                в Kubernetes с использованием Helm.
-            </p>
-            <a href="#" class="project-link">
-                GitLab Repository →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>04 / Infrastructure as Code</h3>
-            <p>
-                Автоматизация создания инфраструктуры
-                с помощью Terraform и Ansible.
-            </p>
-            <a href="#" class="project-link">
-                GitLab Repository →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>05 / Monitoring</h3>
-            <p>
-                Мониторинг инфраструктуры
-                с помощью Prometheus и Grafana.
-            </p>
-            <a href="#" class="project-link">
-                GitLab Repository →
-            </a>
-        </div>
-
-        <div class="card">
-            <h3>06 / Linux Automation</h3>
-            <p>
-                Bash-скрипты для автоматизации
-                администрирования Linux.
-            </p>
-            <a href="#" class="project-link">
-                GitLab Repository →
-            </a>
-        </div>
-
     </div>
 
 </div>
@@ -650,7 +565,7 @@ footer {
 <div class="container contact">
 
     <h2 class="section-title">
-        05. <span>Let's connect</span>
+        04. <span>Let's connect</span>
     </h2>
 
     <p>
@@ -658,26 +573,24 @@ footer {
         and Automation opportunities.
     </p>
 
-    <a href="mailto:your@email.com" class="button">
-        Send me an email →
+    <a href="mailto:arturzamaletdinov@gmail.com" class="button">
+        Email
     </a>
-
-    <div class="socials">
-        <a href="https://github.com/">GitHub</a>
-        <a href="https://gitlab.com/">GitLab</a>
-        <a href="https://linkedin.com/">LinkedIn</a>
-        <a href="#">Telegram</a>
-    </div>
-
+    <a href="https://t.me/ArturGaneev16" 
+        class="button"
+        target="_blank"
+        rel="noopener noreferrer">
+        Telegram
+    </a>
 </div>
 </section>
 
 </main>
 
 <footer>
-    © 2026 YOUR NAME | DevOps Engineer
-    <br>
-    Built with Linux, Coffee & Automation ☕
+    © 2026 GANEEV ARTUR | DevOps Engineer
+    <!-- <br> -->
+    <!-- Built with Linux, Coffee & Automation ☕ -->
 </footer>
 
 </body>
